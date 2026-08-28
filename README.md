@@ -1,7 +1,6 @@
 # 💫 About Me
 
 - 🎓 **Self-taught developer** with a build-by-doing approach (coding since 2025).
-- 🌱 Deepening knowledge in **Algorithms, Systems Programming, and Offensive Security** (CTFs, OverTheWire Bandit).
 - 💬 Primary stack: **C++ (17/20), Python (Django), and TypeScript (Svelte)**.
 - 📫 Reach me: **[Telegram](https://t.me/Yahido_0)**
 
@@ -9,27 +8,9 @@
 
 # 🏆 Top Achievements
 
-* 🔐 **Cybersecurity:** 🥈 Silver Medal @ Kyiv CTF Championship (Team Captain) · 🥉 3rd Place @ KhNUIA Cybersecurity Olympiad.
-* 💻 **Computer Science:** 🥉 3rd Place @ KNU Programming Olympiad · Infomatrix Bucharest International Hackathon Finalist.
-* 🖥️ **Information Technology:** 🥉 3rd Place @ All-Ukrainian IT Olympiad (National Final) · 🥈 2nd Place @ KNU IT Olympiad.
-
----
-
-# 🛠️ Featured Projects
-
-### 💣 [Saper Game](https://github.com/Yah1d0/Saper_Game)
-*High-performance C++/SFML minesweeper.*
-- **Tech:** C++20, SFML 3.x, Custom Optimization.
-- **Features:** MVC architecture, BFS flood fill, dual-layer vertex arrays for massive 1000 x1000 grids.
-
-### ⌨️ [TypeFlow](https://github.com/Yah1d0/typeflow)
-*Minimalist & adaptive typing trainer.*
-- **Tech:** Tauri, Svelte, TypeScript.
-- **Status:** Currently corewriting and redesigning the architecture.
-
-### 🛒 [Store Website](https://github.com/Yah1d0/Store-website)
-*Full-stack web application exploring backend patterns.*
-- **Tech:** Python, Django, SQLite.
+* 🔐 **Cybersecurity:** 🥈 Silver Medal — Kyiv CTF Championship (Team Captain) · 🥉 3rd Place — KhNUIA Cybersecurity Olympiad.
+* 💻 **Computer Science:** 🥉 3rd Place — KNU Programming Olympiad · Infomatrix Bucharest International Hackathon Finalist.
+* 🖥️ **Information Technology:** 🥉 3rd Place — All-Ukrainian IT Olympiad (National Final) · 🥈 2nd Place — KNU IT Olympiad.
 
 ---
 
@@ -38,5 +19,5 @@
 ```text
 Core:        C++17/20 | Python | Django | TypeScript | Svelte | Git
 Advanced IT: MS Excel | MS Access | MS Word | MS PowerPoint
-Learning:    Rust | C | C# | Bash | Linux (SSH/CLI)
+In process:    Rust | Tauri | C | C# | Bash
 ```
