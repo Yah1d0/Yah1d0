@@ -1,6 +1,6 @@
 # 💫 About Me
 
-- 🎓 **Self-taught developer** with a build-by-doing approach (coding since 2025).
+- 🎓 **Self-taught developer** with a build-by-doing approach (coding since late 2024).
 - 💬 Primary stack: **Rust, C++ (17/20), Python (Django), and TypeScript (Svelte)**.
 - 📫 Reach me: **[Telegram](https://t.me/Yahido_0)**
 
@@ -17,7 +17,7 @@
 # 💻 Tech Stack
 
 ```text
-Core:        C++17/20 | Python | Django | TypeScript | Svelte | Git
+Core:        C++17/20 | Python | Django | TypeScript | Svelte | Git | Scikit-learn | NumPy | Pandas
 Advanced IT: MS Excel | MS Access | MS Word | MS PowerPoint
-In process:    Tauri | C | C# | Bash
+In process:    Tauri | C | C# | Bash | Matplotlib | Tensorflow | PyTorch | Yolo
 ```
