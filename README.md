@@ -1,4 +1,4 @@
-# 💫 About Me
+# 🪪 About Me
 
 - 🎓 **Self-taught developer** with a build-by-doing approach (coding since late 2024).
 - 💬 Primary stack: **Rust, C++ (17/20), Python (Django), and TypeScript (Svelte)**.
